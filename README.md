@@ -1,3 +1,5 @@
+this is old.. im writing a graphical version in c++ 
+
 # tiny efi c os <3
 
 a smol lidl ~unix style os that uses the efi provided protocols
